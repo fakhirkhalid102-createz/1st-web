@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Podcast — Landing (Bootstrap)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+   
+    
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Voice Enhancer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#transcript">Transcript</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item ms-2"><button class="btn btn-outline-light btn-sm" data-bs-toggle="modal" data-bs-target="#signupModal">Get Started</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-lg-start text-center mb-4 mb-lg-0">
+          <h1 class="display-6 fw-bold">Create, edit and publish podcasts—smarter.</h1>
+          <p class="lead text-muted">Record high-quality episodes, auto-generate transcripts, get episode-level analytics and share across platforms.</p>
+          <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+            <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#signupModal">Start free trial</button>
+            <a class="btn btn-outline-light btn-lg" href="#features">Learn more</a>
+          </div>
+          <div class="mt-4 text-start">
+            <div class="wave-placeholder">
+            
+              <div>
+                <strong>Episode 1 — Intro to PodCraft</strong>
+                <div class="mt-2">
+                  <audio controls preload="none">
+                    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_2d07fb8d6e.mp3?filename=calm-ambient-2-10955.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                  </audio>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <div class="card card-transparent p-4 shadow-sm">
+            <h5>Auto-transcription</h5>
+            <p class="text-muted">Upload or record — transcripts arrive in minutes with speaker labels and timestamps.</p>
+            <ul class="list-unstyled">
+              <li><i class="fa fa-check-circle text-success me-2"></i>Fast, accurate transcripts</li>
+              <li><i class="fa fa-check-circle text-success me-2"></i>Episode analytics</li>
+              <li><i class="fa fa-check-circle text-success me-2"></i>One-click distribution</li>
+            </ul>
+            <a href="#pricing" class="btn btn-light mt-2">See pricing</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features -->
+  <section id="features" class="py-5">
+    <div class="container">
+      <div class="row text-center mb-4">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="h3">All the tools to run your podcast</h2>
+          <p class="text-muted">Everything from recording to publishing, designed for creators and teams.</p>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="p-3 h-100 card-transparent rounded-3">
+            <div class="feature-icon mb-3"><i class="fa-solid fa-microphone"></i></div>
+            <h5>Record & edit</h5>
+            <p class="text-muted small">Browser-based multi-track recorder. Trim, fade and remove background noise.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 h-100 card-transparent rounded-3">
+            <div class="feature-icon mb-3"><i class="fa-solid fa-file-lines"></i></div>
+            <h5>Transcripts</h5>
+            <p class="text-muted small">Accurate transcripts with timestamps and speaker separation.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 h-100 card-transparent rounded-3">
+            <div class="feature-icon mb-3"><i class="fa-solid fa-share-nodes"></i></div>
+            <h5>Distribution</h5>
+            <p class="text-muted small">Publish to Spotify, Apple Podcasts and RSS with a single click.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transcript sample -->
+  <section id="transcript" class="py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <h3>Transcript (auto)</h3>
+          <div class="transcript mt-3">
+Lorem: 00:00 Hi everyone, welcome to PodCraft. Today we talk about launching fast.
+
+Speaker 2: 00:18 Nice to be here. We'll cover planning, recording, and publishing steps.
+
+Lorem: 00:35 And that's how you get started. Thanks for listening!
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <h5>Episode details</h5>
+          <p class="text-muted small">Length: 12:05 • Published: Oct 31, 2025</p>
+          <a class="btn btn-outline-secondary" href="#">Download transcript</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-5">
+    <div class="container">
+      <div class="row text-center mb-4">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="h3">Pricing</h2>
+          <p class="text-muted">Simple plans — scale as you grow.</p>
+        </div>
+      </div>
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <div class="card-body text-center">
+              <h5>Free</h5>
+              <p class="display-6">$0</p>
+              <p class="text-muted small">Basic recording, limited storage, community support.</p>
+              <button class="btn btn-outline-primary">Start free</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3 border-primary">
+            <div class="card-body text-center">
+              <h5>Pro</h5>
+              <p class="display-6">$12/mo</p>
+              <p class="text-muted small">Unlimited uploads, advanced analytics, priority support.</p>
+              <button class="btn btn-primary">Start trial</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="fw-bold">PodCraft</h5>
+          <p class="small text-muted">Build and grow your show. Simple, fast, reliable.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <small>© 2025 PodCraft • <a href="#">Privacy</a> • <a href="#">Terms</a></small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Signup Modal -->
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Create your account</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="you@example.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="Choose a strong password">
+            </div>
+            <button class="btn btn-primary w-100" type="button">Create account</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
